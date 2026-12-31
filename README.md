@@ -1076,4 +1076,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/utkirbekQutfiddinov/leetcode-solutions/tree/master/0322-coin-change) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/utkirbekQutfiddinov/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
